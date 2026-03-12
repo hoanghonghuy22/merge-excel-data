@@ -1,0 +1,11 @@
+﻿InvoiceID,CustomerName,InvoiceDate,ProductCode,ProductName,Quantity,UnitPrice,TotalAmount,Region,Status
+INV0001,Trần Thị Bình,1/2/2026,P001,Máy in,9,250000,2250000,Hồ Chí Minh,Paid
+INV0002,Trần Thị Bình,1/3/2026,P002,Máy quét,19,550000,10450000,Hà Nội,Paid
+INV0003,Trần Thị Bình,1/4/2026,P004,Chuột không dây,8,1250000,10000000,Cần Thơ,Paid
+INV0004,Ngô Khánh Vy,1/5/2026,P004,Chuột không dây,18,550000,9900000,Hồ Chí Minh,Pending
+INV0005,Phan Nhật Minh,1/6/2026,P005,Màn hình,1,3500000,3500000,Hồ Chí Minh,Overdue
+INV0006,Vũ Đức Anh,1/7/2026,P006,USB 64GB,9,250000,2250000,Hồ Chí Minh,Pending
+INV0007,Trần Thị Bình,1/8/2026,P002,Máy quét,13,150000,1950000,Đà Nẵng,Pending
+INV0008,Phan Nhật Minh,1/9/2026,P005,Màn hình,2,2190000,4380000,Hải Phòng,Overdue
+INV0009,Trần Thị Bình,1/10/2026,P007,Ổ cứng SSD,3,1250000,3750000,Đà Nẵng,Overdue
+INV0010,Phan Nhật Minh,1/11/2026,P006,USB 64GB,19,250000,4750000,Hà Nội,Paid

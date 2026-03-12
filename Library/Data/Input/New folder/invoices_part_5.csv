@@ -1,0 +1,11 @@
+﻿InvoiceID,CustomerName,InvoiceDate,ProductCode,ProductName,Quantity,UnitPrice,TotalAmount,Region,Status
+INV0041,Vũ Đức Anh,2026-02-11,P007,Ổ cứng SSD,15,3500000,52500000,Hà Nội,Overdue
+INV0042,Trần Thị Bình,2026-02-12,P001,Máy in,13,2190000,28470000,Đà Nẵng,Paid
+INV0043,Phạm Thu Hà,2026-02-13,P004,Chuột không dây,7,1250000,8750000,Hải Phòng,Paid
+INV0044,Vũ Đức Anh,2026-02-14,P003,Bàn phím,9,550000,4950000,Hồ Chí Minh,Paid
+INV0045,Bùi Thanh Tâm,2026-02-15,P002,Máy quét,2,2190000,4380000,Cần Thơ,Paid
+INV0046,Trần Thị Bình,2026-02-16,P004,Chuột không dây,6,550000,3300000,Hải Phòng,Pending
+INV0047,Phạm Thu Hà,2026-02-17,P007,Ổ cứng SSD,2,250000,500000,Hải Phòng,Paid
+INV0048,Vũ Đức Anh,2026-02-18,P005,Màn hình,15,399000,5985000,Hải Phòng,Overdue
+INV0049,Ngô Khánh Vy,2026-02-19,P008,Tai nghe,5,250000,1250000,Đà Nẵng,Paid
+INV0050,Nguyễn Văn An,2026-02-20,P001,Máy in,11,150000,1650000,Hà Nội,Overdue

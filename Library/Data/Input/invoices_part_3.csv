@@ -1,0 +1,11 @@
+﻿InvoiceID,CustomerName,InvoiceDate,ProductCode,ProductName,Quantity,UnitPrice,TotalAmount,Region,Status
+INV0021,Lê Hoàng Nam,2026-01-22,P008,Tai nghe,3,3500000,10500000,Hà Nội,Paid
+INV0022,Lê Hoàng Nam,2026-01-23,P003,Bàn phím,14,1250000,17500000,Hà Nội,Pending
+INV0023,Vũ Đức Anh,2026-01-24,P008,Tai nghe,17,399000,6783000,Cần Thơ,Paid
+INV0024,Trần Thị Bình,2026-01-25,P005,Màn hình,11,150000,1650000,Đà Nẵng,Pending
+INV0025,Lê Hoàng Nam,2026-01-26,P008,Tai nghe,1,2190000,2190000,Đà Nẵng,Overdue
+INV0026,Lê Hoàng Nam,2026-01-27,P002,Máy quét,10,3500000,35000000,Cần Thơ,Overdue
+INV0027,Phạm Thu Hà,2026-01-28,P003,Bàn phím,12,3500000,42000000,Hồ Chí Minh,Overdue
+INV0028,Ngô Khánh Vy,2026-01-29,P001,Máy in,20,399000,7980000,Hải Phòng,Paid
+INV0029,Trần Thị Bình,2026-01-30,P006,USB 64GB,10,250000,2500000,Hà Nội,Paid
+INV0030,Phan Nhật Minh,2026-01-31,P002,Máy quét,3,2190000,6570000,Hải Phòng,Paid
